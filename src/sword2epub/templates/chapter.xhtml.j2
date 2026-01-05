@@ -1,0 +1,16 @@
+<html xmlns="http://www.w3.org/1999/xhtml" xmlns:epub="http://www.idpf.org/2007/ops">
+<head>
+    <title>{{ human_book_name }} {{ chapter.chapter }}</title>
+    <link rel="stylesheet" type="text/css" href="styles.css"/>
+</head>
+<body>
+    <h2>{{ human_book_name }} {{ chapter.chapter }}</h2>
+    <div class="chapter">
+        {%- for verse in chapter.verses %}
+        <span class="verse">
+            <span class="verse-num">{{ verse.verse }}</span>{{ verse.text }}
+        </span>
+        {%- endfor %}
+    </div>
+</body>
+</html>

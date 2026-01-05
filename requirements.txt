@@ -1,0 +1,5 @@
+beautifulsoup4>=4.9.0
+lxml>=4.6.0
+Jinja2>=3.0.0
+pysword>=0.2.7
+ebooklib>=0.18

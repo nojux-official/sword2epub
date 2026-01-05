@@ -1,0 +1,205 @@
+/* 
+ * sword2epub default stylesheet
+ * 
+ * Customize this file to change the appearance of generated ePubs.
+ * Copy the templates/ directory and use --template to apply your custom styles.
+ */
+
+/* Base styles */
+body {
+    font-family: Georgia, "Times New Roman", serif;
+    line-height: 1.6;
+    margin: 1em;
+    padding: 0;
+    color: #333;
+}
+
+/* Headings */
+h1 {
+    font-size: 2em;
+    margin-top: 1em;
+    margin-bottom: 0.5em;
+    text-align: center;
+    font-weight: normal;
+    border-bottom: 1px solid #ccc;
+    padding-bottom: 0.3em;
+}
+
+h2 {
+    font-size: 1.4em;
+    margin-top: 1.5em;
+    margin-bottom: 0.5em;
+    font-weight: bold;
+    color: #444;
+}
+
+h3 {
+    font-size: 1.2em;
+    margin-top: 1em;
+    margin-bottom: 0.3em;
+}
+
+/* Chapter container */
+.chapter {
+    margin-top: 1em;
+}
+
+/* Verse styling */
+.verse {
+    margin: 0.1em 0;
+    display: inline;
+}
+
+.verse-num {
+    font-size: 0.7em;
+    vertical-align: super;
+    color: #888;
+    margin-right: 0.1em;
+    font-weight: bold;
+}
+
+/* Chapter number (for drop cap style) */
+.chapter-num {
+    font-size: 2.5em;
+    font-weight: bold;
+    color: #555;
+    float: left;
+    margin-right: 0.2em;
+    margin-top: -0.1em;
+    line-height: 1;
+}
+
+/* Paragraphs */
+p {
+    margin: 0.8em 0;
+    text-align: justify;
+    text-indent: 1em;
+}
+
+p:first-of-type {
+    text-indent: 0;
+}
+
+/* Book title page */
+.book-title {
+    text-align: center;
+    margin-top: 3em;
+    margin-bottom: 2em;
+}
+
+.book-title h1 {
+    border-bottom: none;
+    font-size: 2.5em;
+}
+
+/* Introduction text */
+.book-intro {
+    font-style: italic;
+    margin: 1em 2em;
+    padding: 1em;
+    background: #f9f9f9;
+    border-left: 3px solid #ddd;
+}
+
+/* Poetry formatting (Psalms, etc.) */
+.poetry {
+    margin-left: 2em;
+    font-style: italic;
+}
+
+.poetry-line {
+    display: block;
+    margin: 0.2em 0;
+}
+
+.poetry-indent {
+    margin-left: 1.5em;
+}
+
+/* Red letter (words of Christ) */
+.words-of-christ {
+    color: #c00;
+}
+
+/* Section headings in text */
+.section-heading {
+    font-weight: bold;
+    font-size: 1.1em;
+    margin-top: 1.5em;
+    margin-bottom: 0.5em;
+    text-align: center;
+    font-style: italic;
+}
+
+/* Cross references */
+.cross-ref {
+    font-size: 0.8em;
+    color: #666;
+    vertical-align: super;
+}
+
+/* Footnotes */
+.footnote {
+    font-size: 0.85em;
+    color: #555;
+}
+
+.footnote-marker {
+    font-size: 0.75em;
+    vertical-align: super;
+    color: #888;
+}
+
+/* Links */
+a {
+    color: #0066cc;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* Block quotes */
+blockquote {
+    margin: 1em 2em;
+    padding: 0.5em 1em;
+    border-left: 3px solid #ddd;
+    font-style: italic;
+}
+
+/* Tables (for genealogies, etc.) */
+table {
+    border-collapse: collapse;
+    margin: 1em auto;
+}
+
+th, td {
+    padding: 0.3em 0.6em;
+    border: 1px solid #ddd;
+}
+
+th {
+    background: #f5f5f5;
+    font-weight: bold;
+}
+
+/* Images */
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 1em auto;
+}
+
+.figure {
+    text-align: center;
+    margin: 1em 0;
+}
+
+.figure-caption {
+    font-size: 0.9em;
+    font-style: italic;
+    color: #666;
+    margin-top: 0.5em;
+}
