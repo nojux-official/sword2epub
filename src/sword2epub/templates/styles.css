@@ -39,9 +39,75 @@ h3 {
     margin-bottom: 0.3em;
 }
 
-/* Chapter container */
+/* Chapter container - no page break */
 .chapter {
+    margin-top: 1.5em;
+    margin-bottom: 1em;
+    page-break-inside: auto;
+    page-break-before: avoid;
+    page-break-after: avoid;
+}
+
+/* Title page */
+.title-page {
+    text-align: center;
+    margin-top: 30%;
+}
+
+.title-page h1 {
+    border-bottom: none;
+    font-size: 2.5em;
+}
+
+.title-page .version {
+    color: #666;
+    font-style: italic;
+}
+
+/* Table of contents */
+.toc-list {
+    list-style: none;
+    padding: 0;
+    columns: 2;
+    column-gap: 2em;
+}
+
+.toc-list li {
+    margin: 0.4em 0;
+    break-inside: avoid;
+}
+
+.toc-list a {
+    text-decoration: none;
+    color: #333;
+}
+
+.toc-list a:hover {
+    text-decoration: underline;
+}
+
+/* Chapter links on book page */
+.chapter-links {
     margin-top: 1em;
+    text-align: center;
+}
+
+.chapter-links a {
+    display: inline-block;
+    width: 2.2em;
+    height: 2.2em;
+    line-height: 2.2em;
+    text-align: center;
+    margin: 0.15em;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+    text-decoration: none;
+    color: #333;
+    font-size: 0.9em;
+}
+
+.chapter-links a:hover {
+    background: #f0f0f0;
 }
 
 /* Verse styling */

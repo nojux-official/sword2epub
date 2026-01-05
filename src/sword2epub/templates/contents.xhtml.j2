@@ -1,0 +1,14 @@
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <title>{{ title }}</title>
+    <link rel="stylesheet" type="text/css" href="styles.css"/>
+</head>
+<body>
+    <h1>{{ title }}</h1>
+    <ul class="toc-list">
+        {%- for book, name in books %}
+        <li><a href="book_{{ book.osis_name }}.xhtml">{{ name }}</a></li>
+        {%- endfor %}
+    </ul>
+</body>
+</html>

@@ -1,0 +1,14 @@
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <title>{{ module_info.description or module_info.name }}</title>
+    <link rel="stylesheet" type="text/css" href="styles.css"/>
+</head>
+<body>
+    <div class="title-page">
+        <h1>{{ module_info.description or module_info.name }}</h1>
+        {% if module_info.version %}
+        <p class="version">{{ module_info.version }}</p>
+        {% endif %}
+    </div>
+</body>
+</html>
