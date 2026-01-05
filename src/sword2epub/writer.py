@@ -281,12 +281,16 @@ p {
             template = self.jinja_env.get_template('book_page.xhtml.j2')
             return template.render(book=book, book_name=name)
         except Exception:
+            toc_label = "Turinys" if self.language == 'lt' else "Contents"
             html = f'''<html xmlns="http://www.w3.org/1999/xhtml">
 <head>
     <title>{name}</title>
     <link rel="stylesheet" type="text/css" href="styles.css"/>
 </head>
 <body>
+    <div class="nav-bar">
+        <a href="contents.xhtml">← {toc_label}</a>
+    </div>
     <h1>{name}</h1>
     <div class="chapter-links">
 '''
@@ -305,17 +309,22 @@ p {
             template = self.jinja_env.get_template('book_content.xhtml.j2')
             return template.render(book=book, book_name=book_name)
         except Exception:
+            toc_label = "Turinys" if self.language == 'lt' else "Contents"
             html = f'''<html xmlns="http://www.w3.org/1999/xhtml" xmlns:epub="http://www.idpf.org/2007/ops">
 <head>
     <title>{book_name}</title>
     <link rel="stylesheet" type="text/css" href="styles.css"/>
 </head>
 <body>
+    <div class="nav-bar">
+        <a href="book_{book.osis_name}.xhtml">← {book_name}</a>
+        <a href="contents.xhtml" class="nav-right">{toc_label}</a>
+    </div>
     <h1>{book_name}</h1>
 '''
             for chapter in book.chapters:
                 html += f'    <div class="chapter" id="chapter_{chapter.chapter}">\n'
-                html += f'        <span class="chapter-num">{chapter.chapter}</span>\n'
+                html += f'        <a href="book_{book.osis_name}.xhtml" class="chapter-num">{chapter.chapter}</a>\n'
                 for verse in chapter.verses:
                     html += f'        <span class="verse"><span class="verse-num">{verse.verse}</span>{verse.text}</span>\n'
                 html += '    </div>\n'

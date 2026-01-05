@@ -48,20 +48,72 @@ h3 {
     page-break-after: avoid;
 }
 
-/* Title page */
-.title-page {
+/* Cover page */
+.cover-page {
     text-align: center;
-    margin-top: 30%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
 }
 
-.title-page h1 {
-    border-bottom: none;
+.cover-title {
+    margin-top: 20%;
+    margin-bottom: 2em;
+}
+
+.cover-title h1 {
     font-size: 2.5em;
+    border-bottom: none;
+    margin-bottom: 0.5em;
 }
 
-.title-page .version {
-    color: #666;
+.cover-title .subtitle {
+    font-size: 1.2em;
     font-style: italic;
+    color: #555;
+}
+
+.cover-info {
+    margin-top: auto;
+    margin-bottom: 10%;
+    font-size: 0.9em;
+    color: #666;
+}
+
+.cover-info .about {
+    margin: 1em 2em;
+    line-height: 1.8;
+}
+
+.cover-info .copyright {
+    margin-top: 2em;
+}
+
+.cover-info .version {
+    font-style: italic;
+    margin-top: 0.5em;
+}
+
+/* Navigation bar */
+.nav-bar {
+    margin-bottom: 1em;
+    padding-bottom: 0.5em;
+    border-bottom: 1px solid #ddd;
+    font-size: 0.9em;
+}
+
+.nav-bar a {
+    text-decoration: none;
+    color: #555;
+}
+
+.nav-bar a:hover {
+    text-decoration: underline;
+}
+
+.nav-bar .nav-right {
+    float: right;
 }
 
 /* Table of contents */
@@ -124,7 +176,7 @@ h3 {
     font-weight: bold;
 }
 
-/* Chapter number (for drop cap style) */
+/* Chapter number (clickable link to book page) */
 .chapter-num {
     font-size: 2.5em;
     font-weight: bold;
@@ -133,6 +185,15 @@ h3 {
     margin-right: 0.2em;
     margin-top: -0.1em;
     line-height: 1;
+    text-decoration: none;
+}
+
+.chapter-num:hover {
+    color: #333;
+}
+
+a.chapter-num {
+    cursor: pointer;
 }
 
 /* Paragraphs */

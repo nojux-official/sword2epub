@@ -4,11 +4,24 @@
     <link rel="stylesheet" type="text/css" href="styles.css"/>
 </head>
 <body>
-    <div class="title-page">
-        <h1>{{ module_info.description or module_info.name }}</h1>
-        {% if module_info.version %}
-        <p class="version">{{ module_info.version }}</p>
-        {% endif %}
+    <div class="cover-page">
+        <div class="cover-title">
+            <h1>{{ module_info.description or module_info.name }}</h1>
+            {% if module_info.extra.get('Description_lt') %}
+            <p class="subtitle">{{ module_info.extra.get('Description_lt') }}</p>
+            {% endif %}
+        </div>
+        <div class="cover-info">
+            {% if module_info.extra.get('About') %}
+            <p class="about">{{ module_info.extra.get('About').replace('\\par', '<br/>') | safe }}</p>
+            {% endif %}
+            {% if module_info.extra.get('CopyrightHolder') %}
+            <p class="copyright">© {{ module_info.extra.get('CopyrightDate', '') }} {{ module_info.extra.get('CopyrightHolder') }}</p>
+            {% endif %}
+            {% if module_info.version %}
+            <p class="version">Versija: {{ module_info.version }}</p>
+            {% endif %}
+        </div>
     </div>
 </body>
 </html>

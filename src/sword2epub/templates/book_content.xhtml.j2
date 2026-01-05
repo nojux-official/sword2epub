@@ -4,10 +4,14 @@
     <link rel="stylesheet" type="text/css" href="styles.css"/>
 </head>
 <body>
+    <div class="nav-bar">
+        <a href="book_{{ book.osis_name }}.xhtml">← {{ book_name }}</a>
+        <a href="contents.xhtml" class="nav-right">Turinys</a>
+    </div>
     <h1>{{ book_name }}</h1>
     {%- for chapter in book.chapters %}
     <div class="chapter" id="chapter_{{ chapter.chapter }}">
-        <span class="chapter-num">{{ chapter.chapter }}</span>
+        <a href="book_{{ book.osis_name }}.xhtml" class="chapter-num">{{ chapter.chapter }}</a>
         {%- for verse in chapter.verses %}
         <span class="verse"><span class="verse-num">{{ verse.verse }}</span>{{ verse.text }}</span>
         {%- endfor %}
