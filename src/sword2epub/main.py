@@ -3,8 +3,8 @@
 sword2epub - Convert SWORD Bible modules to ePub format
 
 Usage:
-    python -m sword2epub <module_path> -o output.epub
-    
+    python sword2epub.py <module_path> -o output.epub
+
     or if installed:
     sword2epub <module_path> -o output.epub
 """
