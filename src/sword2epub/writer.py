@@ -378,18 +378,7 @@ p {
         self.book.add_item(title_item)
         spine_items.append(title_item)
         
-        # 2. Contents page (links to books)
-        contents_content = self._render_contents_page(books)
-        contents_item = epub.EpubHtml(
-            title="Turinys" if self.language == 'lt' else "Contents",
-            file_name='contents.xhtml',
-            lang=self.language
-        )
-        contents_item.content = contents_content
-        contents_item.add_item(css_item)
-        self.book.add_item(contents_item)
-        spine_items.append(contents_item)
-        toc.append(contents_item)
+        
         
         # 3. Process each book
         book_toc_items = []
