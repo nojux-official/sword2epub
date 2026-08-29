@@ -29,3 +29,10 @@ output/
 Thumbs.db
 
 stuff/
+*.epub.lua
+*.epub.lua.old
+*.bzs
+*.bzv
+*.bzz
+*.zip
+*.conf
